@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://dnms236penarb"]
+
+[ext_resource type="FontFile" uid="uid://ceebc3yhb46pv" path="res://fonts/Kenney Pixel.ttf" id="1_aa1ad"]
+
+[node name="IH" type="Label"]
+theme_override_colors/font_color = Color(0.909804, 0.909804, 0.909804, 1)
+theme_override_fonts/font = ExtResource("1_aa1ad")
+theme_override_font_sizes/font_size = 36
+text = "  >  This is what the user typed"
+autowrap_mode = 3

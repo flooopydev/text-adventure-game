@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://dvooex3vetswe"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_00cmd"]
+
+[resource]
+script = ExtResource("1_00cmd")
+item_name = "vaultkey"
+item_type = 0
+item_discription = "An old brass key, the metal pitted and green with age. The head is engraved with a faded town crest, worn smooth where countless hands have held it. It smells faintly of river water."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

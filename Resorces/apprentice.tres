@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://mu8ors7f3clr"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_pskge"]
+
+[resource]
+script = ExtResource("1_pskge")
+npc_name = "apprentice"
+initial_dialog = "For anything sharp or heavy, Garrin’s forge is past the fountain."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://ba8fu2oaiwnd5"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_cqcbl"]
+
+[resource]
+script = ExtResource("1_cqcbl")
+item_name = "ashencircle"
+item_type = 2
+item_discription = "A ring of blackened stones and charred herbs, still faintly warm to the touch. The remnants hint at a ritual performed here, its purpose and origin lost to time."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

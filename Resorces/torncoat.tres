@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://dusmxqur5c4bh"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_l2abl"]
+
+[resource]
+script = ExtResource("1_l2abl")
+item_name = "torncoat"
+item_type = 2
+item_discription = "Mayor’s coat, torn into ragged strips. Fresh blood stains the fabric—a grim sign the wearer didn’t get far."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

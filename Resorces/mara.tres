@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=3 format=3 uid="uid://bsu0ikwy7htqx"]
+
+[ext_resource type="Resource" uid="uid://civvgkjbxir7k" path="res://Resorces/talisman.tres" id="1_nca71"]
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_twa2f"]
+
+[resource]
+script = ExtResource("1_twa2f")
+npc_name = "mara"
+quest_item = ExtResource("1_nca71")
+initial_dialog = "I’ve heard strange rumors about the old mill... Unusual signs have been spotted nearby — find some, and they might reveal what’s really going on."
+postquest_dialog = "These signs confirm my fears. Whatever’s happening is connected to an old pact that’s haunted this village for decades. Be careful."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

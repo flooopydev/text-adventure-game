@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3 uid="uid://bymuqx4yn6aki"]
+
+[ext_resource type="Script" uid="uid://cs604oh51ae7q" path="res://scripts/ir.gd" id="1_extub"]
+[ext_resource type="PackedScene" uid="uid://dnms236penarb" path="res://scenes/ih.tscn" id="2_k0oia"]
+[ext_resource type="PackedScene" uid="uid://2kwmguqx1dno" path="res://scenes/response.tscn" id="3_82xsl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k0oia"]
+bg_color = Color(1, 1, 1, 0.0627451)
+expand_margin_left = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 20.0
+
+[node name="IR" type="MarginContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+script = ExtResource("1_extub")
+
+[node name="Zebra" type="Panel" parent="."]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_k0oia")
+
+[node name="Rows" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="IH" parent="Rows" instance=ExtResource("2_k0oia")]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.556863, 0.556863, 0.556863, 1)
+theme_override_font_sizes/font_size = 32
+
+[node name="Response" parent="Rows" instance=ExtResource("3_82xsl")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 36
+bbcode_enabled = true

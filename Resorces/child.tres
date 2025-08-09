@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://bvm2h7u8vhcum"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="2_xok8o"]
+
+[resource]
+script = ExtResource("2_xok8o")
+npc_name = "child"
+initial_dialog = "People disappear when the forest is dark. Mom says it’s better to stay inside."
+postquest_dialog = ""
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

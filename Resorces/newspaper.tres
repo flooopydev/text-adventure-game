@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://daykyyja2rocu"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_1walk"]
+
+[resource]
+script = ExtResource("1_1walk")
+item_name = "newspaper"
+item_type = 2
+item_discription = "Riverside Gazette —September 1920
+Mysterious Disappearances Plague Village
+
+Once again, residents have gone missing near the outskirts of the forest. Rumors persist of age-old customs and uneasy pacts forged long ago. With each passing year, tension grows in Riverside as families prepare anxiously for what the future may hold."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

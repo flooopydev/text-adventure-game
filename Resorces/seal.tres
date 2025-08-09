@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://bn1bu6b3rjk56"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_sepb0"]
+
+[resource]
+script = ExtResource("1_sepb0")
+item_name = "seal"
+item_type = 1
+item_discription = "A heavy wax seal stamped with the mayor’s emblem. Grants authority to enter restricted areas."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

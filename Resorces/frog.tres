@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://bttrel0xna46e"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_o7ych"]
+
+[resource]
+script = ExtResource("1_o7ych")
+item_name = "frog"
+item_type = 1
+item_discription = "A small, ordinary frog with mottled green and brown skin."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

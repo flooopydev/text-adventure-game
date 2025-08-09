@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://02fbsst61ym2"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_413b3"]
+
+[resource]
+script = ExtResource("1_413b3")
+item_name = "bible"
+item_type = 2
+item_discription = "A worn, leather-bound book, its pages yellowed and edges frayed from years of use. A faded bookmark rests on a passage...
+\"When you make a vow to God, do not delay to fulfill it. He has no pleasure in fools; fulfill your vow.\""
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

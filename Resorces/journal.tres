@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://c32qjg50exaxj"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_rkfb7"]
+
+[resource]
+script = ExtResource("1_rkfb7")
+item_name = "journal"
+item_type = 2
+item_discription = "The elders met again tonight. Mara says it’s just talk, but I know better. The forest’s been too quiet—no birds at dawn, no wind in the pines. Even the river runs slower, like it’s holding its breath."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

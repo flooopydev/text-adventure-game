@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=4 format=3 uid="uid://18bwso7doxcf"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_pvrf1"]
+[ext_resource type="Resource" uid="uid://byrieakxkojh4" path="res://Resorces/tankard.tres" id="1_r0yox"]
+[ext_resource type="Resource" uid="uid://dvooex3vetswe" path="res://Resorces/vaultkey.tres" id="2_tkkbv"]
+
+[resource]
+script = ExtResource("1_pvrf1")
+npc_name = "kael"
+quest_item = ExtResource("1_r0yox")
+reward = ExtResource("2_tkkbv")
+initial_dialog = "You… you shouldn’t be here. I can’t— I can’t talk about it. Not without a drink. My hands still shake when I think of that night… the lantern light… the trees moving like they were alive. Just… bring me something strong."
+postquest_dialog = "Alright… you want to know about the last tithe? It’s all written in my journals. I saw what happened that night at the forest’s edge. The way it took him… the way it changed the woods. Take my journals… read them somewhere safe. And here—keep this. It might open doors in town that others can’t."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://167o7tt64jrr"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_wge6i"]
+
+[resource]
+script = ExtResource("1_wge6i")
+npc_name = "shopkeeper"
+initial_dialog = "The mayor’s place? Best not to go there yet… things haven’t been right since he disappeared. You might want to ask around first."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

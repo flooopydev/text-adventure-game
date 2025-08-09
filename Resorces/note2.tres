@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://cxfhwt2lddxlg"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_b6gbi"]
+
+[resource]
+script = ExtResource("1_b6gbi")
+item_name = "note"
+item_type = 2
+item_discription = "I had no choice. The forest’s hunger grows beyond what we can offer. Our people—starving, fading—can’t bear this any longer. The pact was meant to protect us, but it’s become a curse."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

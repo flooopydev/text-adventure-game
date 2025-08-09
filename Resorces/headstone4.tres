@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://ddr2w6c1tkqt0"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_pkisv"]
+
+[resource]
+script = ExtResource("1_pkisv")
+item_name = "headstone4"
+item_type = 0
+item_discription = "The inscription reads: \"Samuel Thorne, 1890.\""
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

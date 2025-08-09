@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://c0104wnm5dyrc"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_hwc1n"]
+
+[resource]
+script = ExtResource("1_hwc1n")
+npc_name = "pastor"
+initial_dialog = "If you seek answers, you may find them among the resting souls — but be warned, some stones guard secrets best left undisturbed."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://bw83jh8x1cyot"]
+
+[ext_resource type="StyleBox" uid="uid://cpt84l7duppce" path="res://Main_Panel.tres" id="1_dwjpw"]
+[ext_resource type="Script" uid="uid://6lo5kt00dy1j" path="res://scripts/game_info.gd" id="1_wmavl"]
+
+[node name="GameInfo" type="PanelContainer"]
+size_flags_vertical = 3
+theme_override_styles/panel = ExtResource("1_dwjpw")
+script = ExtResource("1_wmavl")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="HistoryRows" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 2
+theme_override_constants/separation = 20
+
+[connection signal="mouse_entered" from="ScrollContainer" to="." method="_on_scroll_container_mouse_entered"]
+[connection signal="scroll_started" from="ScrollContainer" to="." method="_on_scroll_container_scroll_started"]

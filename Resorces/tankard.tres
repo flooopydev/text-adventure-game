@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://byrieakxkojh4"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_32f66"]
+
+[resource]
+script = ExtResource("1_32f66")
+item_name = "tankard"
+item_type = 1
+item_discription = "A sturdy wooden tankard. Its frothy contents might help steady your nerves in this uneasy village."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

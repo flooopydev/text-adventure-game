@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://svso8gupukqc"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_ffelh"]
+
+[resource]
+script = ExtResource("1_ffelh")
+item_name = "journal3"
+item_type = 2
+item_discription = "The forest hasn’t been the same. Paths bend where they never did before. At night, I see shapes between the trees—tall, wrong, watching. Sometimes I hear branches snapping, like something heavy is moving just out of sight. If another tithe comes… I don’t think the town will survive it."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

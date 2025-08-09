@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=3 format=3 uid="uid://buwgm6q4mvm5"]
+
+[ext_resource type="Resource" uid="uid://b6340octx4b0" path="res://Resorces/key.tres" id="1_n8f06"]
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="2_hvgow"]
+
+[resource]
+script = ExtResource("2_hvgow")
+npc_name = "guard"
+quest_item = ExtResource("1_n8f06")
+initial_dialog = "I lost the key to the gate somewhere near the riverbank. Find it and I’ll let you through."
+postquest_dialog = "You found it! Finally, the gate’s open — but be warned, the village holds its secrets close. If you’re looking for answers, you might want to find the mayor… if he’s still around."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

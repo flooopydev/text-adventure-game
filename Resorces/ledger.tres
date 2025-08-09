@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://c0m44eqylk4pv"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_8d2pt"]
+
+[resource]
+script = ExtResource("1_8d2pt")
+item_name = "ledger"
+item_type = 1
+item_discription = "1890
+Tithe collected: 2 children.
+Notes: \"Forest calm, offerings accepted.\"
+
+1900
+Tithe collected: 3 children.
+Notes: \"Forests restless, demands grow. Elders warn caution.\"
+
+1910
+Tithe collected: 4 children, 1 elder.
+Notes: \"Offerings heavier; village strained but compliant.\"
+
+1918
+Tithe collected: 5 children.
+Notes: \"Hunger sharpens; some question the cost. Fear settles.\"
+
+1919
+Tithe collected: 4 children.
+Notes: \"Strained offerings; forest’s patience thinning.\""
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://ckxbdbq20tjd7"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_gyeqf"]
+
+[resource]
+script = ExtResource("1_gyeqf")
+npc_name = "oldwoman"
+initial_dialog = "Long ago, before the windows were boarded, before the laughter faded… we made a bargain with the forest. They gave us safety. We gave them what they asked. No one speaks of it now, but the trees remember."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://dss3i2myv2gkl"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_48iy1"]
+
+[resource]
+script = ExtResource("1_48iy1")
+npc_name = "ferryman"
+initial_dialog = "You’re far from home now, inspector. The village hasn’t been the same since the mayor disappeared… Watch the forest. It doesn’t forgive."
+postquest_dialog = ""
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

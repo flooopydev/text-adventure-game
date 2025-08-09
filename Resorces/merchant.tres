@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://bi8lyl1swifg"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_7kuyn"]
+
+[resource]
+script = ExtResource("1_7kuyn")
+npc_name = "merchant"
+initial_dialog = "If you’re after information, you might want to try the tavern. Mara tends to know more than she lets on."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

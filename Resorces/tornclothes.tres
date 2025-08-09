@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://3g52x5ggbw7p"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_qrq5e"]
+
+[resource]
+script = ExtResource("1_qrq5e")
+item_name = "tornclothes"
+item_type = 2
+item_discription = "The cloth is torn in long, ragged strips. The blood’s fresh. Whoever wore this didn’t get far."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

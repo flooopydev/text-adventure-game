@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://civvgkjbxir7k"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_aju06"]
+
+[resource]
+script = ExtResource("1_aju06")
+item_name = "talisman"
+item_type = 1
+item_discription = "A weathered charm, carved from bone and wrapped in faded leather strips. It pulses faintly with an ancient energy—an eerie token tied to the village’s shadowed past."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

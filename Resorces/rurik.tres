@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=3 format=3 uid="uid://bf045gs4717s5"]
+
+[ext_resource type="Resource" uid="uid://cm6ku0q2qrnv2" path="res://Resorces/tools.tres" id="1_1ikmo"]
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_5gxfv"]
+
+[resource]
+script = ExtResource("1_5gxfv")
+npc_name = "rurik"
+quest_item = ExtResource("1_1ikmo")
+initial_dialog = "My apprentice lost my tools deep in the forest. I’m stuck here at the forge, but if you’re brave enough to venture in, you might find them—and perhaps uncover some answers. Be warned: the forest doesn’t take kindly to strangers."
+postquest_dialog = "Thanks for finding my tools. You found torn clothes… That just confirms what I’ve feared — something’s been going wrong in the forest for a while now."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

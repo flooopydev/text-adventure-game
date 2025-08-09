@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://di6barfxt64wa"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_ulq0g"]
+
+[resource]
+script = ExtResource("1_ulq0g")
+item_name = "sparekey"
+item_type = 0
+item_discription = "A simple iron key with a faint scent of salt and riverweed."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

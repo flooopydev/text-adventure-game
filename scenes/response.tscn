@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://2kwmguqx1dno"]
+
+[ext_resource type="FontFile" uid="uid://ceebc3yhb46pv" path="res://fonts/Kenney Pixel.ttf" id="1_hdnxl"]
+
+[node name="Response" type="RichTextLabel"]
+offset_right = 1.0
+offset_bottom = 1365.0
+theme_override_fonts/normal_font = ExtResource("1_hdnxl")
+text = "This is what the game will give back"
+fit_content = true

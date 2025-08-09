@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://c2xckm0ghtf2i"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_l5vt1"]
+
+[resource]
+script = ExtResource("1_l5vt1")
+npc_name = "villager"
+initial_dialog = "Most folks keep to themselves, but if you’re looking for answers, you might want to check the residential area."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

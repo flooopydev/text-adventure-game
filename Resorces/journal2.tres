@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://tieqd3vmo2xn"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_i210y"]
+
+[resource]
+script = ExtResource("1_i210y")
+item_name = "journal2"
+item_type = 2
+item_discription = "I should have stayed home. I told myself I’d watch from the far ridge, but I couldn’t look away. They took him past the treeline, hands bound, lanterns swaying. The light barely touched the clearing when the shadows began to move. The trees leaned in. I heard him cry out once… then silence."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

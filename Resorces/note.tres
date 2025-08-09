@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://4vxtdy38ukik"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_refqi"]
+
+[resource]
+script = ExtResource("1_refqi")
+item_name = "note"
+item_type = 2
+item_discription = "Break the pact, and the forest will not forget. The tithe must be paid."
+metadata/_custom_type_script = "uid://bq82ykim0wq82"

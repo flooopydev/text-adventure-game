@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=3 format=3 uid="uid://vp3x5hpglthi"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_ew0vc"]
+[ext_resource type="Resource" uid="uid://bn1bu6b3rjk56" path="res://Resorces/seal.tres" id="1_xkfxv"]
+
+[resource]
+script = ExtResource("1_ew0vc")
+npc_name = "guard"
+quest_item = ExtResource("1_xkfxv")
+initial_dialog = "Orders from the mayor. No one goes into the forest without his say. Don’t ask what’s out there—just be glad the walls keep it out."
+postquest_dialog = "That’s the mayor’s seal. Guess you’re cleared to pass. Still… keep your wits about you past this point."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

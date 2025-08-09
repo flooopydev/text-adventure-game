@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=4 format=3 uid="uid://ckvuvwg8owbas"]
+
+[ext_resource type="Resource" uid="uid://dtnyklbfafink" path="res://Resorces/envelope.tres" id="1_7diw8"]
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_m2fqc"]
+[ext_resource type="Resource" uid="uid://bn1bu6b3rjk56" path="res://Resorces/seal.tres" id="2_f83vt"]
+
+[resource]
+script = ExtResource("1_m2fqc")
+npc_name = "receptionist"
+quest_item = ExtResource("1_7diw8")
+reward = ExtResource("2_f83vt")
+initial_dialog = "So… you want to see the mayor. That’s not exactly on today’s schedule. But… maybe we can help each other. There’s something in the vault I’ve been meaning to retrieve — small, sealed envelope with my initials. You bring it to me, I’ll give you the mayor’s seal. That should… open a few doors for you."
+postquest_dialog = "Here’s the mayor’s seal. Don’t lose it — it’s your ticket to the forest. Just remember, not everything out there wants visitors."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://b2romanm3w7u7"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_4hbvr"]
+
+[resource]
+script = ExtResource("1_4hbvr")
+npc_name = "drunk"
+initial_dialog = "Ah, heck... I—I've gone and lost that dang spare key to ol’ Kael’s shack by the river bridge... Can’t get in, can’t find it nowhere... Poor Kael’s gonna be mad..."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

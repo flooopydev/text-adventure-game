@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="NPC" load_steps=2 format=3 uid="uid://bm40nhmchrxga"]
+
+[ext_resource type="Script" uid="uid://d3slek1ej6l32" path="res://scripts/Npc.gd" id="1_o8gmr"]
+
+[resource]
+script = ExtResource("1_o8gmr")
+npc_name = "elara"
+initial_dialog = "You nearly scared me half to death! My husband’s down at the dock, but… something’s not right with him."
+postquest_dialog = "..."
+metadata/_custom_type_script = "uid://d3slek1ej6l32"

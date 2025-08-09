@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://cm3oxnf36hdn2"]
+
+[ext_resource type="Script" uid="uid://bq82ykim0wq82" path="res://scripts/Item.gd" id="1_gy0jj"]
+
+[resource]
+script = ExtResource("1_gy0jj")
+item_name = "headstone3"
+item_type = 2
+item_discription = "The inscription reads: \"Thomas Hale, 1900.\""
+metadata/_custom_type_script = "uid://bq82ykim0wq82"
